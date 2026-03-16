@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.env
+.venv
+config/settings.yml
+.idea/
+.vscode/
+.DS_Store
+.claude/settings.local.json
+
